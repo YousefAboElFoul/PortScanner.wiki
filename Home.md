@@ -18,7 +18,7 @@ To install and use the Port Scanner, follow these steps:
 
 1. **Clone the Repository**:
    ```
-   git clone https://github.com/yourusername/port-scanner.git
+   git clone https://github.com/YousefAboElFoul/port-scanner.git
    ```
 
 2. **Navigate to the Directory**:
