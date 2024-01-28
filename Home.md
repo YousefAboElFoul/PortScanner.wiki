@@ -1,5 +1,3 @@
-markdown
-Copy code
 # Port Scanner
 
 ## Overview
